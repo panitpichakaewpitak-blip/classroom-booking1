@@ -1,0 +1,86 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ระบบจองโต๊ะเรียนคับเพือนๆ</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- เอฟเฟกต์พื้นหลัง -->
+  <div class="bg-grid"></div>
+
+  <!-- กระดาน -->
+  <div class="board">
+    TV.กระดาน
+  </div>
+
+  <!-- โต๊ะครู -->
+  <div class="teacher-desk">
+    🪑 โต๊ะครู
+  </div>
+
+  <!-- ประตู -->
+  <div class="door left-door">ประตู</div>
+  <div class="door right-door">หน้าต่าง</div>
+
+  <!-- หัวข้อ -->
+  <h1 class="title">ระบบจองโต๊ะเรียน</h1>
+
+  <!-- ห้องเรียน -->
+  <div class="classroom" id="classroom"></div>
+
+  <!-- POPUP -->
+  <div class="popup-overlay" id="popupOverlay">
+
+    <div class="popup">
+
+      <button class="close-btn" id="closePopup">✕</button>
+
+      <h2>🪑 จองโต๊ะเรียน</h2>
+
+      <div class="selected-seat">
+        โต๊ะที่เลือก :
+        <span id="selectedSeatNumber">1</span>
+      </div>
+
+      <form id="bookingForm">
+
+        <input
+          type="text"
+          id="studentName"
+          placeholder="กรอกชื่อผู้จอง"
+          required
+        />
+
+        <button type="submit">
+          ✅ ยืนยันการจอง
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+       <div class="status-bar">
+    <div class="status-item">
+        <span class="label">ทั้งหมด:</span>
+        <span id="totalDesks" class="value">36</span>
+    </div>
+    <div class="status-item">
+        <span class="label">จองแล้ว:</span>
+        <span id="bookedCount" class="value neon-red">0</span>
+    </div>
+    <div class="status-item">
+        <span class="label">คงเหลือ:</span>
+        <span id="remainingCount" class="value neon-blue">36</span>
+    </div>
+</div>
